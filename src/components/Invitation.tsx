@@ -117,7 +117,7 @@ export default function Invitation() {
           <Reveal>
             <p className="text-lg italic text-balance text-ivory/85">{wedding.welcome}</p>
             <p className="label mt-8 text-ivory/80">With best compliments</p>
-            <p className="mt-2 font-script text-[2.6rem] text-gold">Dr Zaid tai And Family</p>
+            <p className="mt-2 font-script text-[2.6rem] text-gold">Dr Zaid tai & Family</p>
           </Reveal>
         </section>
 
